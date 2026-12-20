@@ -1,6 +1,6 @@
-# Truly Suite Remote Control — iOS build repository
+# Remote Desk Server by Truly — iOS build repository
 
-This repository exists solely to build the Truly Suite Remote Control iOS application on a
+This repository exists solely to build the Remote Desk Server by Truly iOS application on a
 hosted build service. It is not an open-source project.
 
 All rights reserved. See [LICENSE.txt](LICENSE.txt). No right to use,
